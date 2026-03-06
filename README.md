@@ -1,0 +1,2 @@
+# satuhatisejutapeduli
+Yayasan Syech Suakir
